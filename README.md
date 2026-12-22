@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Meet Gajjar — Full Stack Developer" width="100%">
 
-I'm **Meet Gajjar**, a full stack developer building **secure, local-first web applications** — products where the user keeps control of their data and every layer, from the database to the browser, is built to be understood and maintained.
+I'm **Meet Gajjar**, a full stack developer building **secure, local-first web applications** products where the user keeps control of their data and every layer, from the database to the browser, is built to be understood and maintained.
 
 I'm currently building **Northvault** and **Smart Bill AI** (below), and I'm **open to full-stack roles**.
 
